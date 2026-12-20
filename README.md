@@ -91,7 +91,8 @@ PyTorch and [Beat This!](https://github.com/CPJKU/beat_this).
    ./install.sh
    ```
 
-If you move the folder later, delete `.venv` in it and run `./install.sh` again.
+If you move the folder or upgrade your Linux distribution later, the program may
+stop working: see [If something goes wrong](#if-something-goes-wrong).
 
 ## Before you start
 
@@ -136,6 +137,16 @@ Tracks you dropped but did not import yet are lost when you restart the program.
 
 **Pacemaker not found**: check that it is mounted in your file manager and
 contains a hidden folder `.Pacemaker`.
+
+**"No module named 'numpy'" (or another module), or it no longer starts after a
+Linux upgrade or after moving the folder**: the Python environment in `.venv`
+belongs to one Python version and one location. Rebuild it, in the program's
+folder:
+```bash
+rm -rf .venv
+./install.sh
+```
+This does not touch your music, your backups or the Pacemaker.
 
 **Check without changing anything on the device**:
 ```bash
