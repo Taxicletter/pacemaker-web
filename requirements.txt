@@ -1,0 +1,5 @@
+# torch and torchaudio are installed separately by install.sh (CPU-only build).
+flask>=3.0
+mutagen>=1.47
+numpy>=1.26
+beat-this==1.1.0
